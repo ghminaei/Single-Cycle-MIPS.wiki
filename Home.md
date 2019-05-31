@@ -2,7 +2,7 @@
 Welcome to the Single Cycle Processor wiki!
 
 ## Table of contents:
-- [Specifications] 
+- [Specifications](https://github.com/ghminaei/Single-Cycle-MIPS/wiki/Specifications)
 - [Data Path]
 - [Controller]
 
